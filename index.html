@@ -1,0 +1,323 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css"
+        integrity="sha512-DxV+EoADOkOygM4IR9yXP8Sb2qwgidEmeqAEmDKIOfPRQZOWbXCzLC6vjbZyy0vPisbH2SyW27+ddLVCN+OMzQ=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+
+<body>
+    <!-- navbar -->
+    <nav class="navbar navbar-dark navbar-expand-lg  bg-black opacity-75 fixed-top">
+        <div class="container">
+            <a class="navbar-brand" href="#">Binti's TravelMate</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+                data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false"
+                aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse justify-content-end " id="navbar">
+                <ul class="navbar-nav">
+                    <li class="nav-item">
+                        <a class="nav-link active" aria-current="page" href="#home">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#about">About</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#tour">Tours</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#contact">Contact</a>
+                    </li>
+                </ul>
+            </div>
+
+            <!-- Button trigger modal -->
+            <button type="button" class="btn btn-primary bg-secondary" data-bs-toggle="modal"
+                data-bs-target="#exampleModal">
+                Subscribe
+            </button>
+        </div>
+    </nav>
+
+    <!-- Modal -->
+    <div class="modal fade" id="exampleModal" tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="true">
+        <div class="modal-dialog">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h1 class="modal-title fs-5 fw-bold" id="exampleModalLabel">Subscribe To Newsletter</h1>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body">
+                    <div class="mb-3">
+                        <label for="exampleFormControlInput1" class="form-label">Email address</label>
+                        <input type="email" class="form-control" id="exampleFormControlInput1">
+                    </div>
+                    <div class="mb-3">
+                        <label for="exampleFormControlInput1" class="form-label">Full Name</label>
+                        <input type="email" class="form-control" id="exampleFormControlInput1">
+                    </div>
+                </div>
+                <div class="modal-footer">
+                    <button type="button" class="btn btn-primary" data-bs-dismiss="modal">Subscribe</button>
+                    <button type="button" class="btn btn-secondary">Close</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="container-fluid mt-5">
+        <div class="text-center mt-5 p-5 bg-light">
+            <h1 class="fw-bolder" id="home">Explore the World with TravelMate</h1>
+            <p>Unforgettable journeys, crafted with care.</p>
+            <a href="#form"><button class="btn btn-primary" type=" button">Plan Your Trip</button></a>
+        </div>
+
+        <!-- carousel -->
+        <div id="carouselExample" class="carousel slide">
+            <div class="carousel-inner">
+                <div class="carousel-item active">
+                    <img src="maldives.jpg" class="d-block w-100" alt="...">
+                    <div class="carousel-caption d-none d-md-block">
+                        <h5>Discover Maldives</h5>
+                    </div>
+                </div>
+                <div class="carousel-item">
+                    <img src="paris.jpg" class="d-block w-100" alt="...">
+                    <div class="carousel-caption d-none d-md-block">
+                        <h5>Explore Paris</h5>
+                    </div>
+                </div>
+                <div class="carousel-item">
+                    <img src="tokyo.jpg" class="d-block w-100" alt="...">
+                    <div class="carousel-caption d-none d-md-block">
+                        <h5>Discover Tokyo</h5>
+                    </div>
+                </div>
+                <div class="carousel-item">
+                    <img src="nairobi.jpg" class="d-block w-100" alt="...">
+                    <div class="carousel-caption d-none d-md-block">
+                        <h5>Visit Nairobi</h5>
+                    </div>
+                </div>
+                <div class="carousel-item">
+                    <img src="la.jpg" class="d-block w-100" alt="...">
+                    <div class="carousel-caption d-none d-md-block">
+                        <h5>Visit LA</h5>
+                    </div>
+                </div>
+                <div class="carousel-item">
+                    <img src="dubai.jpg" class="d-block w-100" alt="...">
+                    <div class="carousel-caption d-none d-md-block">
+                        <h5>Dubai Tour</h5>
+                    </div>
+                </div>
+            </div>
+            <button class="carousel-control-prev" type="button" data-bs-target="#carouselExample" data-bs-slide="prev">
+                <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                <span class="visually-hidden">Previous</span>
+            </button>
+            <button class="carousel-control-next" type="button" data-bs-target="#carouselExample" data-bs-slide="next">
+                <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                <span class="visually-hidden">Next</span>
+            </button>
+        </div>
+    </div>
+    <!-- grid -->
+    <div class="container">
+        <h2 class="text-center mt-4" id="about">About TravelMate</h2>
+        <div class="row p-5 g-3">
+            <div class="col-sm-12 col-md-6">
+                <p>TravelMate is your trusted partner in planning unforgettable trips across the globe. With a team of
+                    experienced travel experts, we craft personalized adventures that suit your style and budget.</p>
+                <h6>Handpicked destinations</h6>
+                <hr>
+                <h6>Affordable travel packages</h6>
+                <hr>
+                <h6>24/7 customer support</h6>
+            </div>
+            <div class="col-sm-12 col-md-6">
+                <img class="shadow-sm rounded-5" src="car.jpg" alt="">
+            </div>
+
+            <div>
+                <h2 class="fw-bold text-center mt-5">Why Choose TravelMate?</h2>
+            </div>
+        </div>
+    </div>
+    <!-- progress -->
+
+
+    <div class="container">
+        <h5>Customer Satisfaction</h5>
+        <div class="progress " role="progressbar" aria-label="Success example" aria-valuenow="25" aria-valuemin="0"
+            aria-valuemax="100">
+            <div class="progress-bar bg-success" style="width: 95%">95%</div>
+        </div>
+        <h5> Affordable Packages</h5>
+        <div class="progress" role="progressbar" aria-label="Info example" aria-valuenow="50" aria-valuemin="0"
+            aria-valuemax="100">
+            <div class="progress-bar bg-info" style="width: 90%">90%</div>
+        </div>
+        <h5>Return Travelers</h5>
+        <div class="progress" role="progressbar" aria-label="Warning example" aria-valuenow="75" aria-valuemin="0"
+            aria-valuemax="100">
+            <div class="progress-bar bg-warning" style="width: 85%">85%</div>
+        </div>
+    </div>
+
+    <!-- grid -->
+    <div class="container">
+        <h2 class="text-center">Top Packages</h2>
+        <div class="row g-5">
+            <div class="col-sm-12 col-md-6 col-lg-3">
+
+                <div class="card">
+                    <img src="Berry.jpg" class="card-img-top" alt="...">
+                    <div class="card-body">
+                        <h5 class="card-title">Dubai Tour</h5>
+                        <p class="card-text">Desert safari and city lights.</p>
+                        <span class="badge text-bg-success mb-4">From $799</span><br>
+                        <a href="#" class="btn btn-primary"> Book Now</a>
+                    </div>
+                </div>
+
+            </div>
+            <div class="col-sm-12 col-md-6 col-lg-3">
+
+                <div class="card">
+                    <img src="beach.htm" class="card-img-top" alt="...">
+                    <div class="card-body">
+                        <h5 class="card-title">Zanzibar Getaway</h5>
+                        <p class="card-text">Beach bliss and cultural charm.</p>
+                        <span class="badge text-bg-success mb-4">From $999</span><br>
+                        <a href="#" class="btn btn-primary"> Book Now</a>
+                    </div>
+                </div>
+            </div>
+            <div class="col-sm-12 col-md-6 col-lg-3">
+
+                <div class="card">
+                    <img src="image1.htm" class="card-img-top" alt="...">
+                    <div class="card-body">
+                        <h5 class="card-title">Maldives Escape</h5>
+                        <p class="card-text">Ultimate luxury overwater stay.</p>
+                        <span class="badge text-bg-success mb-4">From $1200</span><br>
+                        <a href="#" class="btn btn-primary"> Book Now</a>
+                    </div>
+                </div>
+
+            </div>
+            <div class="col-sm-12 col-md-6 col-lg-3 ">
+
+                <div class="card">
+                    <img src="image2.jpg" class="card-img-top" alt="...">
+                    <div class="card-body">
+                        <h5 class="card-title">5 Days in Dubai</h5>
+                        <p class="card-text">Enjoy luxury shopping, desert safaris, and skyscrapers.</p>
+                        <span class="badge text-bg-success mb-4">From $989</span><br>
+                        <a href="#" class="btn btn-primary"> Book Now</a>
+                    </div>
+                </div>
+
+
+
+            </div>
+        </div>
+    </div>
+    <!-- table -->
+    <h2 class="text-center" id="tour">Upcoming Tours</h2>
+    <table border="1" class="w-75 m-auto">
+        <tr class="border-1 bg-black text-light">
+            <th class="border-end">Destinations</th>
+            <th class="border-end">Date</th>
+            <th class="border-end">Duration</th>
+            <th class="border-end">Price</th>
+        </tr>
+        <tr class="border bg-gradient">
+            <td class="border-end">Cape Town</td>
+            <td class="border-end">June 10, 2025</td>
+            <td class="border-end">7 Days</td>
+            <td class="border-end">$899</td>
+        </tr>
+        <tr class="border bg-gradient">
+            <td class="border-end">Bali</td>
+            <td class="border-end">July 5, 2025</td>
+            <td class="border-end">5 Days</td>
+            <td class="border-end">$1100</td>
+        </tr>
+        <tr class="border bg-gradient">
+            <td class="border-end">Rome</td>
+            <td class="border-end">August 15, 2025</td>
+            <td class="border-end">6 Days</td>
+            <td class="border-end">$999</td>
+        </tr>
+    </table>
+
+    <div class="bg-light p-4 mt-5">
+        <h2 class="text-center m-5">What Our Travelers Say</h2>
+        <div class="d-flex justify-content-around">
+            <div class="bg-white rounded-2 border w-25 p-2">
+                <p>"TravelMate planned my honeymoon in the Maldives and it was magical. Highly recommend!"</p>
+                <h5>– Jane Doe</h5>
+            </div>
+            <div class="bg-white rounded-2 border w-25 p-2">
+                <p>"Superb customer service and unforgettable experiences in Zanzibar!"</p>
+                <h5>– John Smith</h5>
+            </div>
+            <div class="bg-white border-2 border w-25 p-2">
+                <p>"Every detail was taken care of. The Paris trip exceeded my expectations."</p>
+                <h5>– Mary Johnson</h5>
+            </div>
+        </div>
+    </div>
+    <div class="container" id="contact">
+        <h2 class="text-center fw-bold">Get in Touch</h2>
+        <form action="" id="form" class="form-control w-50 m-auto border-0">
+            <label class="form-label mb-2" for="name">Name</label><br>
+            <input class="w-100" type="text"><br>
+            <label class="form-label mb-2" for="">Email</label><br>
+            <input class="w-100 " type="email"><br>
+            <label class="form-label mb-2" for="">Message</label><br>
+            <textarea class="w-100" name="Message" id=""></textarea><br>
+            <button class="bg-info" type="submit">Send</button>
+        </form>
+    </div>
+
+    <div class=" container-fluid bg-black text-center text-light p-5">
+        <div class="row">
+            <div class="col-sm-12 col-md-6 col-lg-4">
+                <h4>TravelMate</h4>
+                <p>We turn your travel dreams into real adventures.</p>
+            </div>
+            <div class="col-md-12 col-lg-4">
+                <h4>Links</h4>
+                <a class="text-decoration-none text-light" href="">Home</a><br>
+                <a class="text-decoration-none text-light" href="">About</a><br>
+                <a class="text-decoration-none text-light" href="">Contact</a><br>
+            </div>
+            <div class="col-md-12 col-lg-4">
+                <h4>Follow us</h4>
+                <a href=""><i class="fa-brands fa-facebook fa-xl" style="color: #ffffff;"></i></a>
+                <a href=""><i class="fa-brands fa-instagram fa-xl" style="color: #ffffff;"></i></a>
+                <a href=""><i class="fa-brands fa-twitter fa-xl" style="color: #ffffff;"></i></a>
+
+            </div>
+            <p class="text-center p-3 ">© 2025 TravelMate. All rights reserved.</p>
+        </div>
+    </div>
+    <script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.11.8/dist/umd/popper.min.js"
+        integrity="sha384-I7E8VVD/ismYTF4hNIPjVp/Zjvgyol6VFvRkX/vR+Vc4jQkC+hVqc2pM8ODewa9r"
+        crossorigin="anonymous"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/js/bootstrap.min.js"
+        integrity="sha384-7qAoOXltbVP82dhxHAUje59V5r2YsVfBafyUDxEdApLPmcdhBPg1DKg1ERo0BZlK"
+        crossorigin="anonymous"></script>
+</body>
+
+</html>
